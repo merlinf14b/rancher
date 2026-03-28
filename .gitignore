@@ -1,0 +1,20 @@
+# Secrets — never commit these
+*-secret.yaml
+*-secret.yml
+*-secret.json
+
+# Kubeconfig
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

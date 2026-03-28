@@ -1,0 +1,13 @@
+# Secrets — never index these
+*-secret.yaml
+*-secret.yml
+*-secret.json
+kubeconfig
+*.kubeconfig
+.kube/
+
+# Logs
+*.log
+
+# Environment
+.env
